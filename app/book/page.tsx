@@ -139,83 +139,28 @@ export default function BookPage() {
           onSubmit={handleSubmit}
           className="bg-white rounded-3xl shadow-lg p-8 flex flex-col gap-6"
         >
-          {/* Parent & Child */}
-          <div className="grid md:grid-cols-2 gap-6">
-            <Field
-              label="Parent / Guardian Name"
-              name="parentName"
-              required
-              placeholder="e.g. Jane Smith"
-            />
-            <Field
-              label="Child's Name"
-              name="childName"
-              required
-              placeholder="e.g. Liam Smith"
-            />
-          </div>
-
-          {/* Age & Care type */}
-          <div className="grid md:grid-cols-2 gap-6">
-            <Field
-              label="Child's Age"
-              name="childAge"
-              required
-              placeholder="e.g. 3 years"
-            />
-            <div className="flex flex-col gap-2">
-              <label className="text-sm font-bold text-gray-700">
-                Type of Care <span className="text-red-400">*</span>
-              </label>
-              <select
-                name="careType"
-                required
-                className="border border-gray-200 rounded-xl px-4 py-3 text-gray-800 focus:outline-none focus:ring-2 focus:ring-tgl-teal bg-gray-50 transition"
-              >
-                <option value="">Select type...</option>
-                <option value="Full Day">Full Day</option>
-                <option value="Half Day">Half Day</option>
-                <option value="After School">After School</option>
-                <option value="Holiday Care">Holiday Care</option>
-              </select>
-            </div>
-          </div>
-
-          {/* Contact */}
-          <div className="grid md:grid-cols-2 gap-6">
-            <Field
-              label="Email Address"
-              name="email"
-              type="email"
-              required
-              placeholder="you@example.com"
-            />
-            <Field
-              label="Phone Number"
-              name="phone"
-              type="tel"
-              required
-              placeholder="+44 000 000 0000"
-            />
-          </div>
-
-          {/* Date */}
           <Field
-            label="Preferred Start Date"
-            name="startDate"
-            type="date"
+            label="Email Address"
+            name="email"
+            type="email"
             required
+            placeholder="you@example.com"
           />
-
-          {/* Message */}
+          <Field
+            label="Phone Number"
+            name="phone"
+            type="tel"
+            required
+            placeholder="+44 000 000 0000"
+          />
           <div className="flex flex-col gap-2">
             <label className="text-sm font-bold text-gray-700">
-              Additional Information
+              Additional Notes
             </label>
             <textarea
               name="message"
               rows={4}
-              placeholder="Any additional details, special requirements, or questions..."
+              placeholder="Any details, special requirements, or questions..."
               className="border border-gray-200 rounded-xl px-4 py-3 text-gray-800 focus:outline-none focus:ring-2 focus:ring-tgl-teal bg-gray-50 resize-none transition"
             />
           </div>
