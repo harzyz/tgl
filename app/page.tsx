@@ -399,14 +399,14 @@ export default function Home() {
             <p className="text-sm text-gray-400">Where Every Child Thrives</p>
           </div>
           <div className="flex flex-col items-center gap-1 text-sm text-gray-400">
-            <p>📧 hello@tglchildcare.co.uk</p>
-            <p>📞 +44 000 000 0000</p>
+            <p>📧 hello@tglimited.co.uk</p>
+            <p>📞 07799073513</p>
             <p>📍 Scotland, UK</p>
           </div>
           <div className="flex flex-col items-center gap-1 text-sm text-gray-400 text-center">
             <p>Registered with the Care Inspectorate</p>
             <p>SCMA Approved Member</p>
-            <p className="text-xs mt-2">© 2025 TGL Childcare Services</p>
+            <p className="text-xs mt-2">© {new Date().getFullYear()} TGL Childcare Services</p>
           </div>
         </div>
       </footer>
